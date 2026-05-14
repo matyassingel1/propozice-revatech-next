@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[32575,["/propozice-revatech-next/_next/static/chunks/0osjffflx4nz8.js","/propozice-revatech-next/_next/static/chunks/082q7h.76_~10.js"],"ViewportBoundary"]
+3:I[32575,["/propozice-revatech-next/_next/static/chunks/0osjffflx4nz8.js","/propozice-revatech-next/_next/static/chunks/082q7h.76_~10.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","h",{"children":[null,["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"REVATECH s.r.o. — elektrotechnické komponenty, řadové svorky Phoenix Contact | Praha 9"}],["$","meta","1",{"name":"description","content":"Distributor elektrotechnických komponent od roku 1999. Phoenix Contact, Weidmüller, WAGO, RITTAL. Exkluzivní dodavatel řadových svorek pro ČEPS a E.ON. ISO 9001 + 14001."}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"HLpFf2shwh9xNiJqXloqw"}
